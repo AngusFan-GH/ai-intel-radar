@@ -1,15 +1,15 @@
 # AI 情报雷达日报（2026-12-08）
 
-当前展示池累计 244 条事件。日报已改成按厂商合并展示，并补充“摘要 / 推荐理由 / 关键信号”，帮助快速判断什么值得继续点开。
+当前展示池累计 241 条事件。日报已改成按厂商合并展示，并补充“摘要 / 推荐理由 / 关键信号”，帮助快速判断什么值得继续点开。
 
-数据概况： 厂商新品 4 条； 新模型 116 条； 新开源项目 104 条； 其他观察 20 条。
+数据概况： 厂商新品 4 条； 新模型 116 条； 新开源项目 101 条； 其他观察 20 条。
 
 ## 厂商新品（4）
 
 ### 月之暗面（1 条重点）
 
 - [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](https://www.together.ai/blog/kimi-k3-1-pro-api)
-  - 中文说明：主体：月之暗面；事件类型：产品发布；来源：官方资讯源；评分：66.85；标签：编程、基础设施。
+  - 中文说明：主体：月之暗面；事件类型：产品发布；来源：官方资讯源；评分：63.21；标签：编程、基础设施。
   - 摘要：这是一项新的 API / 服务能力更新，重点在于更快、更便宜或更易接入的调用方式。
   - 推荐理由：来自官方发布面，可信度比二手转述更高
   - 关键信号：信号来源：官方 RSS；主题更偏 API / 服务能力。
@@ -18,7 +18,7 @@
 ### OpenAI（1 条重点）
 
 - [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
-  - 中文说明：主体：OpenAI；事件类型：产品发布；来源：官方资讯源；评分：54.85；标签：编程。
+  - 中文说明：主体：OpenAI；事件类型：产品发布；来源：官方资讯源；评分：51.21；标签：编程。
   - 摘要：这是官方发布源中的一条更新，核心内容是：Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, s…
   - 推荐理由：来自官方发布面，可信度比二手转述更高
   - 关键信号：信号来源：官方 RSS。
@@ -46,392 +46,366 @@
 
 ### Qwen（3 条重点）
 
-- [Qwen/Qwen4-35B-A3B updated](https://huggingface.co/Qwen/Qwen4-35B-A3B)
-  - 中文说明：主体：Qwen；事件类型：模型发布；来源：Hugging Face 模型流；评分：102.91；标签：endpoints_compatible、eval-results、图像、image-text-to-text、license:apache-2.0、qwen4_moe、region:us、safetensors、transformers。
-  - 摘要：`Qwen/Qwen4-35B-A3B` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 133411，点赞约 6471。
-  - 推荐理由：模型分发页显示下载量约 133411；社区点赞约 6471；这是模型层面的直接更新信号，不是二手媒体转述；属于近 24 小时内的新鲜动态
-  - 关键信号：标签：transformers / safetensors / qwen4_moe / image-text-to-text / license:apache-2.0 / eval-results；下载量：133411；点赞：6471；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results; downloads=133411; likes=6471
-
 - [Qwen/Qwen4-35B-A3B-FP8 updated](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8)
-  - 中文说明：主体：Qwen；事件类型：模型发布；来源：Hugging Face 模型流；评分：102.91；标签：base_model:Qwen/Qwen4-35B-A3B、base_model:quantized:Qwen/Qwen4-35B-A3B、endpoints_compatible、fp8、图像、image-text-to-text、license:apache-2.0、qwen4_moe、region:us、safetensors、transformers。
-  - 摘要：`Qwen/Qwen4-35B-A3B-FP8` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 91155，点赞约 662。
-  - 推荐理由：模型分发页显示下载量约 91155；社区点赞约 662；这是模型层面的直接更新信号，不是二手媒体转述；属于近 24 小时内的新鲜动态
-  - 关键信号：标签：transformers / safetensors / qwen4_moe / image-text-to-text / base_model:Qwen/Qwen4-35B-A3B / base_model:quantized:Qwen/Qwen4-35B-A3B；下载量：91155；点赞：662；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B; downloads=91155; likes=662
+  - 中文说明：主体：Qwen；事件类型：模型发布；来源：Hugging Face 模型流；评分：102.29；标签：base_model:Qwen/Qwen4-35B-A3B、base_model:quantized:Qwen/Qwen4-35B-A3B、endpoints_compatible、fp8、图像、image-text-to-text、license:apache-2.0、qwen4_moe、region:us、safetensors、transformers。
+  - 摘要：`Qwen/Qwen4-35B-A3B-FP8` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 118308，点赞约 687。
+  - 推荐理由：模型分发页显示下载量约 118308；社区点赞约 687；这是模型层面的直接更新信号，不是二手媒体转述；属于近 24 小时内的新鲜动态
+  - 关键信号：标签：transformers / safetensors / qwen4_moe / image-text-to-text / base_model:Qwen/Qwen4-35B-A3B / base_model:quantized:Qwen/Qwen4-35B-A3B；下载量：118308；点赞：687；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, qwen4_moe, image-text-to-text, base_model:Qwen/Qwen4-35B-A3B, base_model:quantized:Qwen/Qwen4-35B-A3B; downloads=118308; likes=687
+
+- [Qwen/Qwen4-35B-A3B updated](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+  - 中文说明：主体：Qwen；事件类型：模型发布；来源：Hugging Face 模型流；评分：102.28；标签：endpoints_compatible、eval-results、图像、image-text-to-text、license:apache-2.0、qwen4_moe、region:us、safetensors、transformers。
+  - 摘要：`Qwen/Qwen4-35B-A3B` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 155467，点赞约 6936。
+  - 推荐理由：模型分发页显示下载量约 155467；社区点赞约 6936；这是模型层面的直接更新信号，不是二手媒体转述；属于近 24 小时内的新鲜动态
+  - 关键信号：标签：transformers / safetensors / qwen4_moe / image-text-to-text / license:apache-2.0 / eval-results；下载量：155467；点赞：6936；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, qwen4_moe, image-text-to-text, license:apache-2.0, eval-results; downloads=155467; likes=6936
 
 - [Qwen/Qwen2-VL-2B-Instruct updated](https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct)
   - 中文说明：主体：Qwen；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2308.12966、arxiv:2409.12191、base_model:Qwen/Qwen2-VL-2B、base_model:finetune:Qwen/Qwen2-VL-2B、conversational、deploy:azure、en、endpoints_compatible、图像、image-text-to-text、基础设施、license:apache-2.0、多模态、qwen2_vl、region:us、safetensors、text-generation-inference、transformers。
-  - 摘要：`Qwen/Qwen2-VL-2B-Instruct` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 895619，点赞约 528。
-  - 推荐理由：模型分发页显示下载量约 895619；社区点赞约 528；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / qwen2_vl / image-text-to-text / multimodal / conversational；下载量：895619；点赞：528；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, qwen2_vl, image-text-to-text, multimodal, conversational; downloads=895619; likes=528
+  - 摘要：`Qwen/Qwen2-VL-2B-Instruct` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 883804，点赞约 529。
+  - 推荐理由：模型分发页显示下载量约 883804；社区点赞约 529；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / qwen2_vl / image-text-to-text / multimodal / conversational；下载量：883804；点赞：529；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, qwen2_vl, image-text-to-text, multimodal, conversational; downloads=883804; likes=529
 
 ### Mistral AI（3 条重点）
 
 - [mistralai/Mistral-Multimodal-Embed-1B updated](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)
   - 中文说明：主体：Mistral AI；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2611.40240、编程、contrastive、custom_code、embeddings、endpoints_compatible、feature-extraction、图像、image-text-retrieval、license:apache-2.0、mistral_contrastive、multilingual、多模态、region:us、safetensors、sentence-transformers、text-to-video-retrieval、transformers、视频、video-text-retrieval、zero-shot-classification。
-  - 摘要：`mistralai/Mistral-Multimodal-Embed-1B` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 8338，点赞约 785。
-  - 推荐理由：模型分发页显示下载量约 8338；社区点赞约 785；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / mistral_contrastive / video-text-retrieval / text-to-video-retrieval / image-text-retrieval；下载量：8338；点赞：785；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, mistral_contrastive, video-text-retrieval, text-to-video-retrieval, image-text-retrieval; downloads=8338; likes=785
+  - 摘要：`mistralai/Mistral-Multimodal-Embed-1B` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 9009，点赞约 776。
+  - 推荐理由：模型分发页显示下载量约 9009；社区点赞约 776；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / mistral_contrastive / video-text-retrieval / text-to-video-retrieval / image-text-retrieval；下载量：9009；点赞：776；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, mistral_contrastive, video-text-retrieval, text-to-video-retrieval, image-text-retrieval; downloads=9009; likes=776
 
 - [mistralai/Leanstral-1.5-119B-A6B updated](https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B)
   - 中文说明：主体：Mistral AI；事件类型：模型发布；来源：Hugging Face 模型流；评分：76.40；标签：base_model:finetune:mistralai/Leanstral-2603、base_model:mistralai/Leanstral-2603、license:apache-2.0、region:us、vllm。
-  - 摘要：`mistralai/Leanstral-1.5-119B-A6B` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 917，点赞约 228。
-  - 推荐理由：模型分发页显示下载量约 917；社区点赞约 228；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：vllm / base_model:mistralai/Leanstral-2603 / base_model:finetune:mistralai/Leanstral-2603 / license:apache-2.0 / region:us；下载量：917；点赞：228；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=vllm, base_model:mistralai/Leanstral-2603, base_model:finetune:mistralai/Leanstral-2603, license:apache-2.0, region:us; downloads=917; likes=228
+  - 摘要：`mistralai/Leanstral-1.5-119B-A6B` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 932，点赞约 228。
+  - 推荐理由：模型分发页显示下载量约 932；社区点赞约 228；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：vllm / base_model:mistralai/Leanstral-2603 / base_model:finetune:mistralai/Leanstral-2603 / license:apache-2.0 / region:us；下载量：932；点赞：228；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=vllm, base_model:mistralai/Leanstral-2603, base_model:finetune:mistralai/Leanstral-2603, license:apache-2.0, region:us; downloads=932; likes=228
 
 - [mistralai/Leanstral-2603 updated](https://huggingface.co/mistralai/Leanstral-2603)
   - 中文说明：主体：Mistral AI；事件类型：模型发布；来源：Hugging Face 模型流；评分：73.60；标签：license:apache-2.0、region:us、vllm。
-  - 摘要：`mistralai/Leanstral-2603` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 196，点赞约 172。
-  - 推荐理由：模型分发页显示下载量约 196；社区点赞约 172；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：vllm / license:apache-2.0 / region:us；下载量：196；点赞：172；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=vllm, license:apache-2.0, region:us; downloads=196; likes=172
+  - 摘要：`mistralai/Leanstral-2603` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 197，点赞约 172。
+  - 推荐理由：模型分发页显示下载量约 197；社区点赞约 172；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：vllm / license:apache-2.0 / region:us；下载量：197；点赞：172；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=vllm, license:apache-2.0, region:us; downloads=197; likes=172
 
 ### 月之暗面（3 条重点）
 
 - [moonshotai/Kimi-K3 updated](https://huggingface.co/moonshotai/Kimi-K3)
   - 中文说明：主体：月之暗面；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：8-bit、编程、compressed-tensors、conversational、custom_code、deploy:sagemaker、eval-results、feature-extraction、图像、image-text-to-text、kimi_k3、license:other、region:us、safetensors、transformers。
-  - 摘要：`moonshotai/Kimi-K3` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 472654，点赞约 11913。
-  - 推荐理由：模型分发页显示下载量约 472654；社区点赞约 11913；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / kimi_k3 / feature-extraction / compressed-tensors / conversational；下载量：472654；点赞：11913；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, kimi_k3, feature-extraction, compressed-tensors, conversational; downloads=472654; likes=11913
+  - 摘要：`moonshotai/Kimi-K3` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 477732，点赞约 11912。
+  - 推荐理由：模型分发页显示下载量约 477732；社区点赞约 11912；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / kimi_k3 / feature-extraction / compressed-tensors / conversational；下载量：477732；点赞：11912；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, kimi_k3, feature-extraction, compressed-tensors, conversational; downloads=477732; likes=11912
 
 - [moonshotai/Kimi-K3.1-Pro updated](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
   - 中文说明：主体：月之暗面；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：8-bit、编程、compressed-tensors、conversational、custom_code、endpoints_compatible、eval-results、图像、image-text-to-text、kimi_k31、license:other、region:us、safetensors、text-generation、transformers。
-  - 摘要：`moonshotai/Kimi-K3.1-Pro` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 139722，点赞约 1929。
-  - 推荐理由：模型分发页显示下载量约 139722；社区点赞约 1929；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / kimi_k31 / text-generation / compressed-tensors / conversational；下载量：139722；点赞：1929；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, kimi_k31, text-generation, compressed-tensors, conversational; downloads=139722; likes=1929
+  - 摘要：`moonshotai/Kimi-K3.1-Pro` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 143598，点赞约 1960。
+  - 推荐理由：模型分发页显示下载量约 143598；社区点赞约 1960；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / kimi_k31 / text-generation / compressed-tensors / conversational；下载量：143598；点赞：1960；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, kimi_k31, text-generation, compressed-tensors, conversational; downloads=143598; likes=1960
 
 - [moonshotai/Kimi-K2.5 updated](https://huggingface.co/moonshotai/Kimi-K2.5)
   - 中文说明：主体：月之暗面；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2602.02276、编程、compressed-tensors、conversational、custom_code、deploy:sagemaker、eval-results、feature-extraction、图像、image-text-to-text、kimi_k25、license:other、region:us、safetensors、transformers。
-  - 摘要：`moonshotai/Kimi-K2.5` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 266885，点赞约 2571。
-  - 推荐理由：模型分发页显示下载量约 266885；社区点赞约 2571；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / kimi_k25 / feature-extraction / compressed-tensors / image-text-to-text；下载量：266885；点赞：2571；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, kimi_k25, feature-extraction, compressed-tensors, image-text-to-text; downloads=266885; likes=2571
+  - 摘要：`moonshotai/Kimi-K2.5` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 268797，点赞约 2571。
+  - 推荐理由：模型分发页显示下载量约 268797；社区点赞约 2571；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / kimi_k25 / feature-extraction / compressed-tensors / image-text-to-text；下载量：268797；点赞：2571；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, kimi_k25, feature-extraction, compressed-tensors, image-text-to-text; downloads=268797; likes=2571
 
 ### MiniMax（3 条重点）
 
 - [MiniMaxAI/MiniMax-H3 updated](https://huggingface.co/MiniMaxAI/MiniMax-H3)
   - 中文说明：主体：MiniMax；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：audio-to-audio-video、audio-video-generation、de、diffusers、en、es、fr、图像、image-text-to-audio-video、image-text-to-video、image-to-audio-video、image-to-video、license:other、minimax-h3、多模态、nl、reference-to-audio-video、region:us、safetensors、sv、synchronized-audio-video、text-to-audio-video、text-to-video、视频、video-to-audio-video、video-to-video、语音。
-  - 摘要：`MiniMaxAI/MiniMax-H3` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 5552572，点赞约 6959。
-  - 推荐理由：模型分发页显示下载量约 5552572；社区点赞约 6959；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：minimax-h3 / diffusers / safetensors / text-to-video / image-to-video / image-text-to-video；下载量：5552572；点赞：6959；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video; downloads=5552572; likes=6959
+  - 摘要：`MiniMaxAI/MiniMax-H3` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 5520256，点赞约 7003。
+  - 推荐理由：模型分发页显示下载量约 5520256；社区点赞约 7003；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：minimax-h3 / diffusers / safetensors / text-to-video / image-to-video / image-text-to-video；下载量：5520256；点赞：7003；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=minimax-h3, diffusers, safetensors, text-to-video, image-to-video, image-text-to-video; downloads=5520256; likes=7003
 
 - [MiniMaxAI/MiniMax-M2 updated](https://huggingface.co/MiniMaxAI/MiniMax-M2)
   - 中文说明：主体：MiniMax；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2504.07164、arxiv:2509.06501、arxiv:2509.13160、编程、conversational、custom_code、deploy:azure、deploy:sagemaker、endpoints_compatible、eval-results、fp8、license:other、minimax_m2、region:us、safetensors、text-generation、transformers。
-  - 摘要：`MiniMaxAI/MiniMax-M2` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 92977，点赞约 1501。
-  - 推荐理由：模型分发页显示下载量约 92977；社区点赞约 1501；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / minimax_m2 / text-generation / conversational / custom_code；下载量：92977；点赞：1501；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, minimax_m2, text-generation, conversational, custom_code; downloads=92977; likes=1501
+  - 摘要：`MiniMaxAI/MiniMax-M2` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 93946，点赞约 1502。
+  - 推荐理由：模型分发页显示下载量约 93946；社区点赞约 1502；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / minimax_m2 / text-generation / conversational / custom_code；下载量：93946；点赞：1502；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, minimax_m2, text-generation, conversational, custom_code; downloads=93946; likes=1502
 
 - [MiniMaxAI/MiniMax-M2.1 updated](https://huggingface.co/MiniMaxAI/MiniMax-M2.1)
   - 中文说明：主体：MiniMax；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2509.06501、编程、conversational、custom_code、deploy:azure、deploy:sagemaker、endpoints_compatible、eval-results、fp8、license:other、minimax_m2、region:us、safetensors、text-generation、transformers。
-  - 摘要：`MiniMaxAI/MiniMax-M2.1` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 12499，点赞约 1261。
-  - 推荐理由：模型分发页显示下载量约 12499；社区点赞约 1261；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / minimax_m2 / text-generation / conversational / custom_code；下载量：12499；点赞：1261；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, minimax_m2, text-generation, conversational, custom_code; downloads=12499; likes=1261
+  - 摘要：`MiniMaxAI/MiniMax-M2.1` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 12660，点赞约 1261。
+  - 推荐理由：模型分发页显示下载量约 12660；社区点赞约 1261；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / minimax_m2 / text-generation / conversational / custom_code；下载量：12660；点赞：1261；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, minimax_m2, text-generation, conversational, custom_code; downloads=12660; likes=1261
 
 ### DeepSeek（3 条重点）
 
 - [deepseek-ai/DeepSeek-V4.1-Flash-1017 updated](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
   - 中文说明：主体：DeepSeek；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：8-bit、conversational、deepseek_v41、deploy:azure、deploy:sagemaker、endpoints_compatible、eval-results、fp8、图像、image-text-to-text、license:mit、region:us、safetensors、text-generation、transformers。
-  - 摘要：`deepseek-ai/DeepSeek-V4.1-Flash-1017` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 525780，点赞约 5488。
-  - 推荐理由：模型分发页显示下载量约 525780；社区点赞约 5488；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / deepseek_v41 / text-generation / image-text-to-text / conversational；下载量：525780；点赞：5488；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational; downloads=525780; likes=5488
+  - 摘要：`deepseek-ai/DeepSeek-V4.1-Flash-1017` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 520102，点赞约 5527。
+  - 推荐理由：模型分发页显示下载量约 520102；社区点赞约 5527；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / deepseek_v41 / text-generation / image-text-to-text / conversational；下载量：520102；点赞：5527；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational; downloads=520102; likes=5527
 
 - [deepseek-ai/DeepSeek-V4.1-Flash updated](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
   - 中文说明：主体：DeepSeek；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：8-bit、conversational、deepseek_v41、deploy:azure、deploy:sagemaker、endpoints_compatible、eval-results、fp8、图像、image-text-to-text、license:mit、region:us、safetensors、text-generation、transformers。
-  - 摘要：`deepseek-ai/DeepSeek-V4.1-Flash` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 541956，点赞约 4960。
-  - 推荐理由：模型分发页显示下载量约 541956；社区点赞约 4960；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / deepseek_v41 / text-generation / image-text-to-text / conversational；下载量：541956；点赞：4960；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational; downloads=541956; likes=4960
+  - 摘要：`deepseek-ai/DeepSeek-V4.1-Flash` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 541483，点赞约 4961。
+  - 推荐理由：模型分发页显示下载量约 541483；社区点赞约 4961；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / deepseek_v41 / text-generation / image-text-to-text / conversational；下载量：541483；点赞：4961；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, deepseek_v41, text-generation, image-text-to-text, conversational; downloads=541483; likes=4961
 
 - [deepseek-ai/DeepSeek-V4-Flash-Vision-Exp updated](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp)
   - 中文说明：主体：DeepSeek；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：8-bit、deepseek_v4、endpoints_compatible、eval-results、fp8、图像、image-text-to-text、license:mit、region:us、safetensors、text-generation、transformers。
-  - 摘要：`deepseek-ai/DeepSeek-V4-Flash-Vision-Exp` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 21776，点赞约 903。
-  - 推荐理由：模型分发页显示下载量约 21776；社区点赞约 903；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / deepseek_v4 / text-generation / image-text-to-text / license:mit；下载量：21776；点赞：903；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, deepseek_v4, text-generation, image-text-to-text, license:mit; downloads=21776; likes=903
+  - 摘要：`deepseek-ai/DeepSeek-V4-Flash-Vision-Exp` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 23227，点赞约 903。
+  - 推荐理由：模型分发页显示下载量约 23227；社区点赞约 903；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / deepseek_v4 / text-generation / image-text-to-text / license:mit；下载量：23227；点赞：903；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, deepseek_v4, text-generation, image-text-to-text, license:mit; downloads=23227; likes=903
 
 ### Zhipu AI（3 条重点）
 
 - [zai-org/GLM-5.3-Flash updated](https://huggingface.co/zai-org/GLM-5.3-Flash)
   - 中文说明：主体：Zhipu AI；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2602.15763、conversational、deploy:azure、deploy:sagemaker、en、endpoints_compatible、eval-results、fp8、glm5_next、图像、image-text-to-text、license:mit、region:us、safetensors、transformers、zh。
-  - 摘要：`zai-org/GLM-5.3-Flash` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 5482947，点赞约 3244。
-  - 推荐理由：模型分发页显示下载量约 5482947；社区点赞约 3244；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / glm5_next / image-text-to-text / conversational / en；下载量：5482947；点赞：3244；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, glm5_next, image-text-to-text, conversational, en; downloads=5482947; likes=3244
+  - 摘要：`zai-org/GLM-5.3-Flash` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 5453920，点赞约 3247。
+  - 推荐理由：模型分发页显示下载量约 5453920；社区点赞约 3247；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / glm5_next / image-text-to-text / conversational / en；下载量：5453920；点赞：3247；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, glm5_next, image-text-to-text, conversational, en; downloads=5453920; likes=3247
 
 - [zai-org/GLM-5.3 updated](https://huggingface.co/zai-org/GLM-5.3)
   - 中文说明：主体：Zhipu AI；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2602.15763、conversational、deploy:sagemaker、en、endpoints_compatible、eval-results、fp8、glm_moe_dsa、license:other、region:us、safetensors、text-generation、transformers、zh。
-  - 摘要：`zai-org/GLM-5.3` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 627866，点赞约 2511。
-  - 推荐理由：模型分发页显示下载量约 627866；社区点赞约 2511；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / glm_moe_dsa / text-generation / conversational / en；下载量：627866；点赞：2511；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, glm_moe_dsa, text-generation, conversational, en; downloads=627866; likes=2511
+  - 摘要：`zai-org/GLM-5.3` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 618846，点赞约 2520。
+  - 推荐理由：模型分发页显示下载量约 618846；社区点赞约 2520；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / glm_moe_dsa / text-generation / conversational / en；下载量：618846；点赞：2520；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, glm_moe_dsa, text-generation, conversational, en; downloads=618846; likes=2520
 
 - [zai-org/GLM-OCR updated](https://huggingface.co/zai-org/GLM-OCR)
   - 中文说明：主体：Zhipu AI；事件类型：模型发布；来源：Hugging Face 模型流；评分：85.00；标签：arxiv:2603.10910、conversational、de、deploy:azure、deploy:sagemaker、en、endpoints_compatible、es、eval-results、fr、glm_ocr、图像、image-text-to-text、image-to-text、ja、ko、license:mit、region:us、ru、safetensors、transformers、zh。
-  - 摘要：`zai-org/GLM-OCR` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 2460284，点赞约 2230。
-  - 推荐理由：模型分发页显示下载量约 2460284；社区点赞约 2230；这是模型层面的直接更新信号，不是二手媒体转述
-  - 关键信号：标签：transformers / safetensors / glm_ocr / image-text-to-text / conversational / image-to-text；下载量：2460284；点赞：2230；信号来源：Hugging Face 模型页
-  - 原文摘要：tags=transformers, safetensors, glm_ocr, image-text-to-text, conversational, image-to-text; downloads=2460284; likes=2230
+  - 摘要：`zai-org/GLM-OCR` 的 Hugging Face 模型页最近发生了更新，通常对应新权重、量化版本、模型卡或可用性变化。 当前可见下载量约 2433862，点赞约 2231。
+  - 推荐理由：模型分发页显示下载量约 2433862；社区点赞约 2231；这是模型层面的直接更新信号，不是二手媒体转述
+  - 关键信号：标签：transformers / safetensors / glm_ocr / image-text-to-text / conversational / image-to-text；下载量：2433862；点赞：2231；信号来源：Hugging Face 模型页
+  - 原文摘要：tags=transformers, safetensors, glm_ocr, image-text-to-text, conversational, image-to-text; downloads=2433862; likes=2231
 
-## 新开源项目（104）
+## 新开源项目（101）
 
 ### OpenAI（3 条重点）
 
 - [openai/openai-python: v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0)
-  - 中文说明：主体：OpenAI；事件类型：开源项目发布；来源：GitHub Release；评分：80.21；标签：Agent、编程、图像、基础设施。
+  - 中文说明：主体：OpenAI；事件类型：开源项目发布；来源：GitHub Release；评分：76.57；标签：Agent、编程、图像、基础设施。
   - 摘要：`openai/openai-python` 刚发布了一个新版本，说明这个 SDK 或开源项目最近有明确的版本更新。
-  - 推荐理由：release 代表项目维护者已经给出明确版本边界，信号强于普通提交；属于近 24 小时内的新鲜动态
+  - 推荐理由：release 代表项目维护者已经给出明确版本边界，信号强于普通提交
   - 关键信号：信号来源：GitHub Release；适合优先查看 release notes、破坏性变更和版本号。
   - 原文摘要：## [3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07) ### Features * **api:** add moderation options to image edits ([#4380](https://github.c…
 
 - [openai/openai-python: v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0)
-  - 中文说明：主体：OpenAI；事件类型：开源项目发布；来源：GitHub Release；评分：69.57；标签：基础设施。
+  - 中文说明：主体：OpenAI；事件类型：开源项目发布；来源：GitHub Release；评分：65.93；标签：基础设施。
   - 摘要：`openai/openai-python` 刚发布了一个新版本，说明这个 SDK 或开源项目最近有明确的版本更新。
   - 推荐理由：release 代表项目维护者已经给出明确版本边界，信号强于普通提交
   - 关键信号：信号来源：GitHub Release；适合优先查看 release notes、破坏性变更和版本号。
   - 原文摘要：## [3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05) ### Features * **api:** group Completions usage and costs by completion window ([#4376]…
 
 - [openai/openai-python: v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0)
-  - 中文说明：主体：OpenAI；事件类型：开源项目发布；来源：GitHub Release；评分：69.35；标签：Agent、基础设施。
+  - 中文说明：主体：OpenAI；事件类型：开源项目发布；来源：GitHub Release；评分：65.71；标签：Agent、基础设施。
   - 摘要：`openai/openai-python` 刚发布了一个新版本，说明这个 SDK 或开源项目最近有明确的版本更新。
   - 推荐理由：release 代表项目维护者已经给出明确版本边界，信号强于普通提交
   - 关键信号：信号来源：GitHub Release；适合优先查看 release notes、破坏性变更和版本号。
   - 原文摘要：## [3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05) ### ⚠ BREAKING CHANGES * **api:** Type checkers can flag direct `provider.region` acces…
+
+### Qwen（3 条重点）
+
+- [QwenLM/qwen-code is trending](https://github.com/QwenLM/qwen-code)
+  - 中文说明：主体：Qwen；事件类型：开源项目发布；来源：GitHub 发现流；评分：76.00；标签：Agent、编程。
+  - 摘要：`QwenLM/qwen-code` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。An open-source AI coding agent that lives in your terminal.
+  - 推荐理由：当前 GitHub stars 约 31220，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：31220；信号来源：GitHub 发现流。
+  - 原文摘要：An open-source AI coding agent that lives in your terminal.
+
+- [QwenLM/Qwen4 is trending](https://github.com/QwenLM/Qwen4)
+  - 中文说明：主体：Qwen；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.53；标签：未打标签。
+  - 摘要：`QwenLM/Qwen4` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.
+  - 推荐理由：当前 GitHub stars 约 640，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：640；信号来源：GitHub 发现流。
+  - 原文摘要：Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.
+
+- [QwenLM/Qwen-MM-Plugins is trending](https://github.com/QwenLM/Qwen-MM-Plugins)
+  - 中文说明：主体：Qwen；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.19；标签：Agent、多模态。
+  - 摘要：`QwenLM/Qwen-MM-Plugins` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。Make any agent harness multimodal-native.
+  - 推荐理由：当前 GitHub stars 约 3235，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：3235；信号来源：GitHub 发现流。
+  - 原文摘要：Make any agent harness multimodal-native.
 
 ### 月之暗面（3 条重点）
 
 - [MoonshotAI/kimi-code is trending](https://github.com/MoonshotAI/kimi-code)
   - 中文说明：主体：月之暗面；事件类型：开源项目发布；来源：GitHub 发现流；评分：76.00；标签：Agent、编程。
   - 摘要：`MoonshotAI/kimi-code` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。Kimi Code CLI — The Starting Point for Next-Gen Agents
-  - 推荐理由：当前 GitHub stars 约 8383，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：8383；信号来源：GitHub 发现流。
+  - 推荐理由：当前 GitHub stars 约 8386，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：8386；信号来源：GitHub 发现流。
   - 原文摘要：Kimi Code CLI — The Starting Point for Next-Gen Agents
 
 - [MoonshotAI/MoonEP is trending](https://github.com/MoonshotAI/MoonEP)
-  - 中文说明：主体：月之暗面；事件类型：开源项目发布；来源：GitHub 发现流；评分：72.43；标签：未打标签。
+  - 中文说明：主体：月之暗面；事件类型：开源项目发布；来源：GitHub 发现流；评分：74.98；标签：未打标签。
   - 摘要：`MoonshotAI/MoonEP` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts
   - 推荐理由：当前 GitHub stars 约 1221，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
   - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1221；信号来源：GitHub 发现流。
   - 原文摘要：MoonEP: A Perfectly Balanced Expert Parallelism Library via Dynamic Redundant Experts
 
-- [MoonshotAI/checkpoint-engine is trending](https://github.com/MoonshotAI/checkpoint-engine)
-  - 中文说明：主体：月之暗面；事件类型：开源项目发布；来源：GitHub 发现流；评分：66.92；标签：基础设施。
-  - 摘要：`MoonshotAI/checkpoint-engine` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。Checkpoint-engine is a simple middleware to update model weights in LLM inference engines
-  - 推荐理由：当前 GitHub stars 约 1029，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度
-  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：1029；信号来源：GitHub 发现流。
-  - 原文摘要：Checkpoint-engine is a simple middleware to update model weights in LLM inference engines
+- [MoonshotAI/FlashKDA is trending](https://github.com/MoonshotAI/FlashKDA)
+  - 中文说明：主体：月之暗面；事件类型：开源项目发布；来源：GitHub 发现流；评分：73.99；标签：未打标签。
+  - 摘要：`MoonshotAI/FlashKDA` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。FlashKDA: high-performance Kimi Delta Attention kernels
+  - 推荐理由：当前 GitHub stars 约 1303，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1303；信号来源：GitHub 发现流。
+  - 原文摘要：FlashKDA: high-performance Kimi Delta Attention kernels
+
+### StepFun（3 条重点）
+
+- [stepfun-ai/gelab-zero is trending](https://github.com/stepfun-ai/gelab-zero)
+  - 中文说明：主体：StepFun；事件类型：开源项目发布；来源：GitHub 发现流；评分：76.00；标签：Agent。
+  - 摘要：`stepfun-ai/gelab-zero` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。STEP-GUI: The top GUI agent solution in the galaxy. Developed by the StepFun-GELab team and powered by StepFun’s cuttin…
+  - 推荐理由：当前 GitHub stars 约 2302，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：2302；信号来源：GitHub 发现流。
+  - 原文摘要：STEP-GUI: The top GUI agent solution in the galaxy. Developed by the StepFun-GELab team and powered by StepFun’s cutting-edge research capabilities.
+
+- [stepfun-ai/Step-Code is trending](https://github.com/stepfun-ai/Step-Code)
+  - 中文说明：主体：StepFun；事件类型：开源项目发布；来源：GitHub 发现流；评分：73.30；标签：编程。
+  - 摘要：`stepfun-ai/Step-Code` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
+  - 推荐理由：当前 GitHub stars 约 1086，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1086；信号来源：GitHub 发现流。
+
+- [stepfun-ai/SteptronOss is trending](https://github.com/stepfun-ai/SteptronOss)
+  - 中文说明：主体：StepFun；事件类型：开源项目发布；来源：GitHub 发现流；评分：70.93；标签：未打标签。
+  - 摘要：`stepfun-ai/SteptronOss` 最近进入 GitHub 高活跃区间，属于用于评测模型或 agent 能力的开源项目。A lightweight, AI-native training framework for large language models. Designed for fast iteration, reproducible experi…
+  - 推荐理由：当前 GitHub stars 约 590，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度
+  - 关键信号：开源类型：用于评测模型或 agent 能力的开源项目；GitHub stars：590；信号来源：GitHub 发现流。
+  - 原文摘要：A lightweight, AI-native training framework for large language models. Designed for fast iteration, reproducible experiments, and modular configuration across SFT, RLVR, and evalu…
+
+### wrong-nebula（1 条重点）
+
+- [wrong-nebula/sculta is trending](https://github.com/wrong-nebula/sculta)
+  - 中文说明：主体：wrong-nebula；事件类型：开源项目发布；来源：GitHub 发现流；评分：76.00；标签：Agent。
+  - 摘要：`wrong-nebula/sculta` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CL…
+  - 推荐理由：当前 GitHub stars 约 13894，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：13894；信号来源：GitHub 发现流。
+  - 原文摘要：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+### EL4CTEO（1 条重点）
+
+- [EL4CTEO/rust-blender-mcp is trending](https://github.com/EL4CTEO/rust-blender-mcp)
+  - 中文说明：主体：EL4CTEO；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.99；标签：未打标签。
+  - 摘要：`EL4CTEO/rust-blender-mcp` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。Blender MCP, in Rust. 20x faster tool calls.
+  - 推荐理由：当前 GitHub stars 约 996，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：996；信号来源：GitHub 发现流。
+  - 原文摘要：Blender MCP, in Rust. 20x faster tool calls.
+
+### ModelScope（3 条重点）
+
+- [modelscope/FunClip is trending](https://github.com/modelscope/FunClip)
+  - 中文说明：主体：ModelScope；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.99；标签：视频。
+  - 摘要：`modelscope/FunClip` 最近进入 GitHub 高活跃区间，属于用于语音处理或语音识别的开源项目。FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.
+  - 推荐理由：当前 GitHub stars 约 6683，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：用于语音处理或语音识别的开源项目；GitHub stars：6683；信号来源：GitHub 发现流。
+  - 原文摘要：FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.
+
+- [modelscope/ms-swift is trending](https://github.com/modelscope/ms-swift)
+  - 中文说明：主体：ModelScope；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.82；标签：未打标签。
+  - 摘要：`modelscope/ms-swift` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 30…
+  - 推荐理由：当前 GitHub stars 约 16273，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：16273；信号来源：GitHub 发现流。
+  - 原文摘要：Use PEFT or Full-parameter to CPT/SFT/DPO/GRPO 600+ LLMs (Qwen3.8, DeepSeek-V4, GLM-5.1, InternLM3, Llama4, ...) and 300+ MLLMs (Qwen3-VL, Qwen3-Omni, InternVL3.5, Ovis2.5, GLM5.3…
+
+- [modelscope/FunASR is trending](https://github.com/modelscope/FunASR)
+  - 中文说明：主体：ModelScope；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.77；标签：语音、基础设施。
+  - 摘要：`modelscope/FunASR` 最近进入 GitHub 高活跃区间，属于用于语音处理或语音识别的开源项目。Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pi…
+  - 推荐理由：当前 GitHub stars 约 21250，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：用于语音处理或语音识别的开源项目；GitHub stars：21250；信号来源：GitHub 发现流。
+  - 原文摘要：Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.
 
 ### MiniMax（3 条重点）
 
 - [MiniMax-AI/MFlashKV is trending](https://github.com/MiniMax-AI/MFlashKV)
-  - 中文说明：主体：MiniMax；事件类型：开源项目发布；来源：GitHub 发现流；评分：76.00；标签：未打标签。
+  - 中文说明：主体：MiniMax；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.99；标签：未打标签。
   - 摘要：`MiniMax-AI/MFlashKV` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
-  - 推荐理由：当前 GitHub stars 约 1512，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1512；信号来源：GitHub 发现流。
+  - 推荐理由：当前 GitHub stars 约 2343，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：2343；信号来源：GitHub 发现流。
+
+- [MiniMax-AI/minimax-code is trending](https://github.com/MiniMax-AI/minimax-code)
+  - 中文说明：主体：MiniMax；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.98；标签：编程。
+  - 摘要：`MiniMax-AI/minimax-code` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+  - 推荐理由：当前 GitHub stars 约 2427，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：2427；信号来源：GitHub 发现流。
+  - 原文摘要：MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 
 - [MiniMax-AI/MSA is trending](https://github.com/MiniMax-AI/MSA)
-  - 中文说明：主体：MiniMax；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.99；标签：未打标签。
+  - 中文说明：主体：MiniMax；事件类型：开源项目发布；来源：GitHub 发现流；评分：74.76；标签：未打标签。
   - 摘要：`MiniMax-AI/MSA` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
   - 推荐理由：近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：459；信号来源：GitHub 发现流。
-
-- [MiniMax-AI/MiniMax-M4 is trending](https://github.com/MiniMax-AI/MiniMax-M4)
-  - 中文说明：主体：MiniMax；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.97；标签：未打标签。
-  - 摘要：`MiniMax-AI/MiniMax-M4` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
-  - 推荐理由：当前 GitHub stars 约 1182，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1182；信号来源：GitHub 发现流。
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：475；信号来源：GitHub 发现流。
 
 ### DeepSeek（3 条重点）
-
-- [deepseek-ai/DeepInfer is trending](https://github.com/deepseek-ai/DeepInfer)
-  - 中文说明：主体：DeepSeek；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.99；标签：基础设施。
-  - 摘要：`deepseek-ai/DeepInfer` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。DeepInfer: High-performance, large-scale inference framework for DeepSeek models
-  - 推荐理由：当前 GitHub stars 约 27879，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：27879；信号来源：GitHub 发现流。
-  - 原文摘要：DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
 - [deepseek-ai/deepseek-harness is trending](https://github.com/deepseek-ai/deepseek-harness)
   - 中文说明：主体：DeepSeek；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.98；标签：未打标签。
   - 摘要：`deepseek-ai/deepseek-harness` 最近进入 GitHub 高活跃区间，属于用于扩展现有 AI 系统能力的插件或集成项目。DeepSeek Harness: Everything is a Plugin.
-  - 推荐理由：当前 GitHub stars 约 291941，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：用于扩展现有 AI 系统能力的插件或集成项目；GitHub stars：291941；信号来源：GitHub 发现流。
+  - 推荐理由：当前 GitHub stars 约 292329，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：用于扩展现有 AI 系统能力的插件或集成项目；GitHub stars：292329；信号来源：GitHub 发现流。
   - 原文摘要：DeepSeek Harness: Everything is a Plugin.
 
-- [deepseek-ai/DeepJIT is trending](https://github.com/deepseek-ai/DeepJIT)
-  - 中文说明：主体：DeepSeek；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.37；标签：未打标签。
-  - 摘要：`deepseek-ai/DeepJIT` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。A lightweight library for xPU kernel JIT compilation
-  - 推荐理由：近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：493；信号来源：GitHub 发现流。
-  - 原文摘要：A lightweight library for xPU kernel JIT compilation
+- [deepseek-ai/DeepInfer is trending](https://github.com/deepseek-ai/DeepInfer)
+  - 中文说明：主体：DeepSeek；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.41；标签：基础设施。
+  - 摘要：`deepseek-ai/DeepInfer` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。DeepInfer: High-performance, large-scale inference framework for DeepSeek models
+  - 推荐理由：当前 GitHub stars 约 27922，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：27922；信号来源：GitHub 发现流。
+  - 原文摘要：DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 
-### Qwen（3 条重点）
-
-- [QwenLM/qwen-code is trending](https://github.com/QwenLM/qwen-code)
-  - 中文说明：主体：Qwen；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.90；标签：Agent、编程。
-  - 摘要：`QwenLM/qwen-code` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。An open-source AI coding agent that lives in your terminal.
-  - 推荐理由：当前 GitHub stars 约 31193，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：31193；信号来源：GitHub 发现流。
-  - 原文摘要：An open-source AI coding agent that lives in your terminal.
-
-- [QwenLM/Qwen4 is trending](https://github.com/QwenLM/Qwen4)
-  - 中文说明：主体：Qwen；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.89；标签：未打标签。
-  - 摘要：`QwenLM/Qwen4` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.
-  - 推荐理由：当前 GitHub stars 约 623，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：623；信号来源：GitHub 发现流。
-  - 原文摘要：Qwen4 is the foundation model developed by Qwen Team, Alibaba Group.
-
-- [QwenLM/FlashQLA is trending](https://github.com/QwenLM/FlashQLA)
-  - 中文说明：主体：Qwen；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.75；标签：未打标签。
-  - 摘要：`QwenLM/FlashQLA` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。high-performance linear attention kernel library built on TileLang
-  - 推荐理由：当前 GitHub stars 约 790，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：790；信号来源：GitHub 发现流。
-  - 原文摘要：high-performance linear attention kernel library built on TileLang
-
-### ModelScope（3 条重点）
-
-- [modelscope/evalscope is trending](https://github.com/modelscope/evalscope)
-  - 中文说明：主体：ModelScope；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.43；标签：未打标签。
-  - 摘要：`modelscope/evalscope` 最近进入 GitHub 高活跃区间，属于用于评测模型或 agent 能力的开源项目。A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmar…
-  - 推荐理由：当前 GitHub stars 约 3784，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：用于评测模型或 agent 能力的开源项目；GitHub stars：3784；信号来源：GitHub 发现流。
-  - 原文摘要：A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.
-
-- [modelscope/FunASR is trending](https://github.com/modelscope/FunASR)
-  - 中文说明：主体：ModelScope；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.33；标签：语音、基础设施。
-  - 摘要：`modelscope/FunASR` 最近进入 GitHub 高活跃区间，属于用于语音处理或语音识别的开源项目。Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pi…
-  - 推荐理由：当前 GitHub stars 约 21239，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：用于语音处理或语音识别的开源项目；GitHub stars：21239；信号来源：GitHub 发现流。
-  - 原文摘要：Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.
-
-- [modelscope/FunClip is trending](https://github.com/modelscope/FunClip)
-  - 中文说明：主体：ModelScope；事件类型：开源项目发布；来源：GitHub 发现流；评分：74.75；标签：视频。
-  - 摘要：`modelscope/FunClip` 最近进入 GitHub 高活跃区间，属于用于语音处理或语音识别的开源项目。FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.
-  - 推荐理由：当前 GitHub stars 约 6680，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：用于语音处理或语音识别的开源项目；GitHub stars：6680；信号来源：GitHub 发现流。
-  - 原文摘要：FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.
+- [deepseek-ai/3FS is trending](https://github.com/deepseek-ai/3FS)
+  - 中文说明：主体：DeepSeek；事件类型：开源项目发布；来源：GitHub 发现流；评分：74.77；标签：基础设施。
+  - 摘要：`deepseek-ai/3FS` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+  - 推荐理由：当前 GitHub stars 约 10548，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：10548；信号来源：GitHub 发现流。
+  - 原文摘要：A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
 
 ### InternLM（3 条重点）
 
 - [InternLM/lmdeploy is trending](https://github.com/InternLM/lmdeploy)
-  - 中文说明：主体：InternLM；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.32；标签：未打标签。
+  - 中文说明：主体：InternLM；事件类型：开源项目发布；来源：GitHub 发现流；评分：75.80；标签：未打标签。
   - 摘要：`InternLM/lmdeploy` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。LMDeploy is a toolkit for compressing, deploying, and serving LLMs.
-  - 推荐理由：当前 GitHub stars 约 8170，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：8170；信号来源：GitHub 发现流。
+  - 推荐理由：当前 GitHub stars 约 8171，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：8171；信号来源：GitHub 发现流。
   - 原文摘要：LMDeploy is a toolkit for compressing, deploying, and serving LLMs.
 
+- [InternLM/Sage-Interaction is trending](https://github.com/InternLM/Sage-Interaction)
+  - 中文说明：主体：InternLM；事件类型：开源项目发布；来源：GitHub 发现流；评分：58.73；标签：未打标签。
+  - 摘要：`InternLM/Sage-Interaction` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
+  - 推荐理由：近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
+  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：121；信号来源：GitHub 发现流。
+
 - [InternLM/xtuner is trending](https://github.com/InternLM/xtuner)
-  - 中文说明：主体：InternLM；事件类型：开源项目发布；来源：GitHub 发现流；评分：61.64；标签：未打标签。
+  - 中文说明：主体：InternLM；事件类型：开源项目发布；来源：GitHub 发现流；评分：58.01；标签：未打标签。
   - 摘要：`InternLM/xtuner` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。A Next-Generation Training Engine Built for Ultra-Large MoE Models
   - 推荐理由：当前 GitHub stars 约 5223，已不是早期小项目；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度
   - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：5223；信号来源：GitHub 发现流。
   - 原文摘要：A Next-Generation Training Engine Built for Ultra-Large MoE Models
 
-- [InternLM/Sage-Interaction is trending](https://github.com/InternLM/Sage-Interaction)
-  - 中文说明：主体：InternLM；事件类型：开源项目发布；来源：GitHub 发现流；评分：61.51；标签：未打标签。
-  - 摘要：`InternLM/Sage-Interaction` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
-  - 推荐理由：近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：118；信号来源：GitHub 发现流。
-
-### StepFun（3 条重点）
-
-- [stepfun-ai/SteptronOss is trending](https://github.com/stepfun-ai/SteptronOss)
-  - 中文说明：主体：StepFun；事件类型：开源项目发布；来源：GitHub 发现流；评分：74.57；标签：未打标签。
-  - 摘要：`stepfun-ai/SteptronOss` 最近进入 GitHub 高活跃区间，属于用于评测模型或 agent 能力的开源项目。A lightweight, AI-native training framework for large language models. Designed for fast iteration, reproducible experi…
-  - 推荐理由：当前 GitHub stars 约 590，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：用于评测模型或 agent 能力的开源项目；GitHub stars：590；信号来源：GitHub 发现流。
-  - 原文摘要：A lightweight, AI-native training framework for large language models. Designed for fast iteration, reproducible experiments, and modular configuration across SFT, RLVR, and evalu…
-
-- [stepfun-ai/gelab-zero is trending](https://github.com/stepfun-ai/gelab-zero)
-  - 中文说明：主体：StepFun；事件类型：开源项目发布；来源：GitHub 发现流；评分：74.21；标签：Agent。
-  - 摘要：`stepfun-ai/gelab-zero` 最近进入 GitHub 高活跃区间，属于面向 AI agent 或编码助手的开源项目。STEP-GUI: The top GUI agent solution in the galaxy. Developed by the StepFun-GELab team and powered by StepFun’s cuttin…
-  - 推荐理由：当前 GitHub stars 约 2300，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI agent 或编码助手的开源项目；GitHub stars：2300；信号来源：GitHub 发现流。
-  - 原文摘要：STEP-GUI: The top GUI agent solution in the galaxy. Developed by the StepFun-GELab team and powered by StepFun’s cutting-edge research capabilities.
-
-- [stepfun-ai/Step-Code is trending](https://github.com/stepfun-ai/Step-Code)
-  - 中文说明：主体：StepFun；事件类型：开源项目发布；来源：GitHub 发现流；评分：73.62；标签：编程。
-  - 摘要：`stepfun-ai/Step-Code` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
-  - 推荐理由：当前 GitHub stars 约 1084，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1084；信号来源：GitHub 发现流。
-
-### Tencent Hunyuan（3 条重点）
-
-- [Tencent-Hunyuan/Hy-MT2 is trending](https://github.com/Tencent-Hunyuan/Hy-MT2)
-  - 中文说明：主体：Tencent Hunyuan；事件类型：开源项目发布；来源：GitHub 发现流；评分：73.66；标签：未打标签。
-  - 摘要：`Tencent-Hunyuan/Hy-MT2` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。当前公开描述较少。
-  - 推荐理由：当前 GitHub stars 约 1809，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1809；信号来源：GitHub 发现流。
-
-- [Tencent-Hunyuan/UniRL is trending](https://github.com/Tencent-Hunyuan/UniRL)
-  - 中文说明：主体：Tencent Hunyuan；事件类型：开源项目发布；来源：GitHub 发现流；评分：73.47；标签：多模态。
-  - 摘要：`Tencent-Hunyuan/UniRL` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。UniRL is a Framework for Unified Multimodal Model Reinforcement Learning
-  - 推荐理由：当前 GitHub stars 约 1066，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：1066；信号来源：GitHub 发现流。
-  - 原文摘要：UniRL is a Framework for Unified Multimodal Model Reinforcement Learning
-
-- [Tencent-Hunyuan/Hyra-results is trending](https://github.com/Tencent-Hunyuan/Hyra-results)
-  - 中文说明：主体：Tencent Hunyuan；事件类型：开源项目发布；来源：GitHub 发现流；评分：71.95；标签：未打标签。
-  - 摘要：`Tencent-Hunyuan/Hyra-results` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。Research artifacts from Hyra (/ˈhaɪ.rɑː/)
-  - 推荐理由：近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：329；信号来源：GitHub 发现流。
-  - 原文摘要：Research artifacts from Hyra (/ˈhaɪ.rɑː/)
-
-### ByteDance Seed（3 条重点）
-
-- [ByteDance-Seed/VeOmni is trending](https://github.com/ByteDance-Seed/VeOmni)
-  - 中文说明：主体：ByteDance Seed；事件类型：开源项目发布；来源：GitHub 发现流；评分：73.00；标签：未打标签。
-  - 摘要：`ByteDance-Seed/VeOmni` 最近进入 GitHub 高活跃区间，属于围绕模型权重、模型推理或模型家族的开源项目。VeOmni: Scaling Any Modality Model Training with Model-Centric Distributed Recipe Zoo
-  - 推荐理由：当前 GitHub stars 约 2331，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度；属于近 24 小时内的新鲜动态
-  - 关键信号：开源类型：围绕模型权重、模型推理或模型家族的开源项目；GitHub stars：2331；信号来源：GitHub 发现流。
-  - 原文摘要：VeOmni: Scaling Any Modality Model Training with Model-Centric Distributed Recipe Zoo
-
-- [ByteDance-Seed/EdgeBench is trending](https://github.com/ByteDance-Seed/EdgeBench)
-  - 中文说明：主体：ByteDance Seed；事件类型：开源项目发布；来源：GitHub 发现流；评分：56.00；标签：未打标签。
-  - 摘要：`ByteDance-Seed/EdgeBench` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。EdgeBench: Unveiling scaling laws of learning from real-world environments
-  - 推荐理由：近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：490；信号来源：GitHub 发现流。
-  - 原文摘要：EdgeBench: Unveiling scaling laws of learning from real-world environments
-
-- [ByteDance-Seed/Triton-distributed is trending](https://github.com/ByteDance-Seed/Triton-distributed)
-  - 中文说明：主体：ByteDance Seed；事件类型：开源项目发布；来源：GitHub 发现流；评分：56.00；标签：未打标签。
-  - 摘要：`ByteDance-Seed/Triton-distributed` 最近进入 GitHub 高活跃区间，属于面向 AI 应用或基础设施的开源项目。Distributed Compiler and Optimized Parallel Kernels
-  - 推荐理由：当前 GitHub stars 约 1600，说明已经形成一定关注度；近期在 GitHub 发现流里活跃，适合判断开源生态的真实热度
-  - 关键信号：开源类型：面向 AI 应用或基础设施的开源项目；GitHub stars：1600；信号来源：GitHub 发现流。
-  - 原文摘要：Distributed Compiler and Optimized Parallel Kernels
-
 ## 其他观察（20）
 
 ### OpenAI（3 条重点）
 
+- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
+  - 中文说明：主体：OpenAI；事件类型：观察事项；来源：官方资讯源；评分：70.21；标签：编程。
+  - 摘要：这是官方发布源中的一条更新，核心内容是：Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defen…
+  - 推荐理由：来自官方发布面，可信度比二手转述更高；属于近 24 小时内的新鲜动态
+  - 关键信号：信号来源：官方 RSS。
+  - 原文摘要：Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
-  - 中文说明：主体：OpenAI；事件类型：观察事项；来源：官方资讯源；评分：57.51；标签：未打标签。
+  - 中文说明：主体：OpenAI；事件类型：观察事项；来源：官方资讯源；评分：53.88；标签：未打标签。
   - 摘要：这是官方发布源中的一条更新，核心内容是：Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% o…
   - 推荐理由：来自官方发布面，可信度比二手转述更高
   - 关键信号：信号来源：官方 RSS；主题更偏案例/采用情况。
   - 原文摘要：Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 
-- [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
-  - 中文说明：主体：OpenAI；事件类型：观察事项；来源：官方资讯源；评分：25.18；标签：未打标签。
-  - 摘要：这是一篇官方实践或方法说明，核心是解释某个模型或能力在真实业务中的使用方式。
-  - 推荐理由：来自官方发布面，可信度比二手转述更高
+- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
+  - 中文说明：主体：OpenAI；事件类型：观察事项；来源：官方资讯源；评分：40.55；标签：编程。
+  - 摘要：这是官方发布源中的一条更新，核心内容是：See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with…
+  - 推荐理由：来自官方发布面，可信度比二手转述更高；属于近 24 小时内的新鲜动态
   - 关键信号：信号来源：官方 RSS。
-  - 原文摘要：NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment)
-  - 中文说明：主体：OpenAI；事件类型：观察事项；来源：官方资讯源；评分：24.85；标签：基础设施。
-  - 摘要：这是官方发布源中的一条更新，核心内容是：We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We expl…
-  - 推荐理由：来自官方发布面，可信度比二手转述更高
-  - 关键信号：信号来源：官方 RSS。
-  - 原文摘要：We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
+  - 原文摘要：See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
 
 ### Tencent Hunyuan（1 条重点）
 
@@ -442,53 +416,53 @@
   - 关键信号：信号来源：厂商官网页面；动态类型：官网动态。
   - 原文摘要：See how teamwork, leadership and global reach bring Tencent's vision and values to life.
 
+### Hugging Face（3 条重点）
+
+- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
+  - 中文说明：主体：Hugging Face；事件类型：观察事项；来源：官方资讯源；评分：42.56；标签：未打标签。
+  - 摘要：这是官方发布源中的一条更新，核心内容是：SPECTER3: Embeddings for scientific search and patent retrieval
+  - 推荐理由：来自官方发布面，可信度比二手转述更高；属于近 24 小时内的新鲜动态
+  - 关键信号：信号来源：官方 RSS。
+
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
+  - 中文说明：主体：Hugging Face；事件类型：观察事项；来源：官方资讯源；评分：39.21；标签：未打标签。
+  - 摘要：这是官方发布源中的一条更新，核心内容是：Post-quantum SSH on the Hub
+  - 推荐理由：来自官方发布面，可信度比二手转述更高；属于近 24 小时内的新鲜动态
+  - 关键信号：信号来源：官方 RSS。
+
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
+  - 中文说明：主体：Hugging Face；事件类型：观察事项；来源：官方资讯源；评分：35.21；标签：未打标签。
+  - 摘要：这是官方发布源中的一条更新，核心内容是：Harness Adapters for All, Now!
+  - 推荐理由：来自官方发布面，可信度比二手转述更高
+  - 关键信号：信号来源：官方 RSS。
+
 ### NVIDIA AI（3 条重点）
 
 - [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)
-  - 中文说明：主体：NVIDIA AI；事件类型：观察事项；来源：官方资讯源；评分：42.70；标签：未打标签。
+  - 中文说明：主体：NVIDIA AI；事件类型：观察事项；来源：官方资讯源；评分：39.06；标签：未打标签。
   - 摘要：这是官方发布源中的一条更新，核心内容是：In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulation…
   - 推荐理由：来自官方发布面，可信度比二手转述更高；属于近 24 小时内的新鲜动态
   - 关键信号：信号来源：官方 RSS。
   - 原文摘要：In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first c…
 
 - [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/)
-  - 中文说明：主体：NVIDIA AI；事件类型：观察事项；来源：官方资讯源；评分：26.83；标签：未打标签。
+  - 中文说明：主体：NVIDIA AI；事件类型：观察事项；来源：官方资讯源；评分：23.19；标签：未打标签。
   - 摘要：这是官方发布源中的一条更新，核心内容是：When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence…
   - 推荐理由：来自官方发布面，可信度比二手转述更高
   - 关键信号：信号来源：官方 RSS。
   - 原文摘要：When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NI…
 
 - [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid](https://blogs.nvidia.com/blog/grid-data-centers/)
-  - 中文说明：主体：NVIDIA AI；事件类型：观察事项；来源：官方资讯源；评分：26.80；标签：未打标签。
+  - 中文说明：主体：NVIDIA AI；事件类型：观察事项；来源：官方资讯源；评分：23.16；标签：未打标签。
   - 摘要：这是官方发布源中的一条更新，核心内容是：The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president…
   - 推荐理由：来自官方发布面，可信度比二手转述更高
   - 关键信号：信号来源：官方 RSS。
   - 原文摘要：The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.…
 
-### Hugging Face（3 条重点）
-
-- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
-  - 中文说明：主体：Hugging Face；事件类型：观察事项；来源：官方资讯源；评分：38.85；标签：未打标签。
-  - 摘要：这是官方发布源中的一条更新，核心内容是：Harness Adapters for All, Now!
-  - 推荐理由：来自官方发布面，可信度比二手转述更高
-  - 关键信号：信号来源：官方 RSS。
-
-- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual)
-  - 中文说明：主体：Hugging Face；事件类型：观察事项；来源：官方资讯源；评分：23.00；标签：未打标签。
-  - 摘要：这是官方发布源中的一条更新，核心内容是：EVA-Bench Goes Multilingual: What English Scores Don't Tell You
-  - 推荐理由：来自官方发布面，可信度比二手转述更高
-  - 关键信号：信号来源：官方 RSS。
-
-- [Voice Code Bench joins the Open ASR Leaderboard](https://huggingface.co/blog/voice-code-bench)
-  - 中文说明：主体：Hugging Face；事件类型：观察事项；来源：官方资讯源；评分：23.00；标签：编程、语音。
-  - 摘要：这是官方发布源中的一条更新，核心内容是：Voice Code Bench joins the Open ASR Leaderboard
-  - 推荐理由：来自官方发布面，可信度比二手转述更高
-  - 关键信号：信号来源：官方 RSS。
-
 ### Qwen（1 条重点）
 
 - [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4)
-  - 中文说明：主体：Qwen；事件类型：观察事项；来源：官方资讯源；评分：26.85；标签：未打标签。
+  - 中文说明：主体：Qwen；事件类型：观察事项；来源：官方资讯源；评分：23.21；标签：未打标签。
   - 摘要：这是官方发布源中的一条更新，核心内容是：Welcome Qwen 4: Cutting-edge intelligence on-device
   - 推荐理由：来自官方发布面，可信度比二手转述更高
   - 关键信号：信号来源：官方 RSS。
